@@ -1,0 +1,52 @@
+kind	check	numbers	result
+gate	entries in the weighted average	ours 54, paper 54	PASSED
+gate	sum of sample sizes	ours 318924, paper 318924	PASSED
+gate	entries left out	ours [18, 23, 34, 48], paper 18 23 34 48	PASSED
+gate	axis fit	largest residual 0.000365 points	PASSED
+MAIN	men, weighted (abstract)	ours 47.7857	paper 47.8	PASSED
+MAIN	women, weighted (abstract)	ours 39.2712	paper 39.3	PASSED
+MAIN	relative gap, percent (abstract)	ours 21.6813	paper 22	PASSED
+secondary	relative gap, percent (footnote 5)	ours 21.6813	paper 21.7	PASSED
+secondary	absolute gap, points (footnote 5)	ours 8.5145	paper 8.5	PASSED
+secondary	men, unweighted (footnote 5)	ours 54.1764	paper 54.2	PASSED
+secondary	women, unweighted (footnote 5)	ours 44.4259	paper 44.4	PASSED
+gate	raw gaps positive / negative over 58	ours 56 / 2, paper 56 / 2	PASSED
+gate	subset since 2025: entries and sum N	ours 16 and 113981, paper 16 and 113981	PASSED
+secondary	subset since 2025: men (footnote 1)	ours 39.8185	paper 39.8	PASSED
+secondary	subset since 2025: women (footnote 1)	ours 34.4117	paper 34.4	PASSED
+secondary	subset since 2025: relative gap (footnote 1)	ours 15.7120	paper 15.7	PASSED
+reading	entry 1 vs its Table A2 note	men found, women found (within 0.05 points)	PASSED
+reading	entry 2 vs its Table A2 note	men found, women found (within 0.05 points)	PASSED
+reading	entry 4 vs its Table A2 note	men found, women found (within 0.05 points)	PASSED
+reading	entry 6 vs its Table A2 note	men found, women found (within 0.05 points)	PASSED
+reading	entry 9 vs its Table A2 note	men found, women found (within 0.05 points)	PASSED
+reading	entry 10 vs its Table A2 note	men found, women found (within 0.05 points)	PASSED
+reading	entry 11 vs its Table A2 note	men found, women found (within 0.05 points)	PASSED
+reading	entry 13 vs its Table A2 note	men found, women found (within 0.05 points)	PASSED
+reading	entry 14 vs its Table A2 note	men found, women found (within 0.05 points)	PASSED
+reading	entry 19 vs its Table A2 note	men found, women found (within 0.05 points)	PASSED
+reading	entry 20 vs its Table A2 note	men found, women found (within 0.05 points)	PASSED
+reading	entry 22 vs its Table A2 note	men found, women found (within 0.05 points)	PASSED
+reading	entry 23 vs its Table A2 note	men found, women found (within 0.05 points)	PASSED
+reading	entry 24 vs its Table A2 note	men found, women found (within 0.05 points)	PASSED
+reading	entry 25 vs its Table A2 note	men found, women found (within 0.05 points)	PASSED
+reading	entry 30 vs its Table A2 note	men found, women found (within 0.05 points)	PASSED
+reading	entry 34 vs its Table A2 note	men found, women found (within 0.05 points)	PASSED
+reading	entry 35 vs its Table A2 note	men found, women found (within 0.05 points)	PASSED
+reading	entry 36 vs its Table A2 note	men found, women in words (within 0.05 points)	PASSED
+reading	entry 38 vs its Table A2 note	men found, women found (within 0.05 points)	PASSED
+reading	entry 47 vs its Table A2 note	men found, women found (within 0.05 points)	PASSED
+reading	entry 48 vs its Table A2 note	men found, women found (within 0.05 points)	PASSED
+reading	entry 52 vs its Table A2 note	men found, women found (within 0.05 points)	PASSED
+reading	entry 53 vs its Table A2 note	men found, women found (within 0.05 points)	PASSED
+reading	entry 55 vs its Table A2 note	men found, women found (within 0.05 points)	PASSED
+reading	entry 58 vs its Table A2 note	men found, women found (within 0.05 points)	PASSED
+diagnostic	entries whose two readings both appear in their Table A2 note	35 of 58	REPORTED
+reading	grey segment ends against the two markers, 58 rows	largest gap 0.0006 points	PASSED
+diagnostic	exact N, Table A1 against Figure 1 labels	58 entries read in Table A1, 0 disagree []	AGREE
+planted	T1 unweighted	men 54.18 women 44.43 rel 21.95	CAUGHT
+planted	T2 genders swapped	men 39.27 women 47.79 rel -17.82	CAUGHT
+planted	T3 sample sizes one row off	men 48.96 women 39.42 rel 24.20	CAUGHT
+planted	T4 men as denominator	men 47.79 women 39.27 rel 17.82	CAUGHT
+planted	T5 axis from the panel edges (reported only)	men 47.99 women 40.25 rel 19.23	CAUGHT
+failures (main, gates, secondary, reading, planted): 0
