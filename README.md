@@ -8,7 +8,7 @@ This repository holds one improvement made by the census of quantitative analyse
 paper's main result, the sample-size-weighted share of men and of women who use generative AI across 54 surveys and studies (47.8 and 39.3
 percent, a relative gap of 22 percent, over 318,924 respondents), from the rates drawn in Figure 1 of the paper and the sample sizes printed in
 its row labels. All three numbers match, and so do the other pooled numbers of the paper that the same inputs allow. By the census rules the
-study scores 6 of 7. Everything is in `improved/`. It holds none of the authors' materials and no input data.
+study scores 5 of 6. Everything is in `improved/`. It holds none of the authors' materials and no input data.
 
 ## The rates and the figure
 

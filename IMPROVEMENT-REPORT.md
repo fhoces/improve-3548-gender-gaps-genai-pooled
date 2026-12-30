@@ -5,8 +5,8 @@
 | Study | Global Evidence on Gender Gaps and Generative AI Over Time |
 | Authors | Katelyn Cranney, Solène Delecourt and Rembrand Koning, 2026 |
 | Version used | Harvard Business School Working Paper 25-023, revision of May 2026, https://www.hbs.edu/faculty/publications/66548 |
-| Census score before | 3 of 7: method described in detail; no code or data published |
-| Census score after | 6 of 7: the pooled adoption rates are computed again from the per-source rates and sample sizes the paper prints, and match; mark "inputs read off a figure; sample sizes as printed" |
+| Census score before | 2 of 6: method described in detail; no code or data published |
+| Census score after | 5 of 6: the pooled adoption rates are computed again from the per-source rates and sample sizes the paper prints, and match; mark "inputs read off a figure; sample sizes as printed" |
 | Date | 28 December 2026 |
 | Done by | Claude Opus 5.5, under the census project's improvement protocol |
 | Cost | 5.42 dollars at API list prices: 2.40 for the searches, the code and its checks and 3.02 for the second check and this repository |
