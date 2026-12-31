@@ -4,11 +4,13 @@ Katelyn Cranney, Solène Delecourt and Rembrand Koning, Harvard Business School 
 
 **What was improved, and how it was checked: see the report, [IMPROVEMENT-REPORT.md](IMPROVEMENT-REPORT.md).**
 
+**Level since 31 December 2026.** The study as published: 2 of 6. With this improvement: 3 of 6. The level with this improvement went from 5 to 3: pooling results that other surveys printed is arithmetic, not a run on data. See the note of that date at the end of the report.
+
 This repository holds one improvement made by the census of quantitative analyses of AI and the US economy: Python code that computes the
 paper's main result, the sample-size-weighted share of men and of women who use generative AI across 54 surveys and studies (47.8 and 39.3
 percent, a relative gap of 22 percent, over 318,924 respondents), from the rates drawn in Figure 1 of the paper and the sample sizes printed in
 its row labels. All three numbers match, and so do the other pooled numbers of the paper that the same inputs allow. By the census rules the
-study scores 5 of 6. Everything is in `improved/`. It holds none of the authors' materials and no input data.
+study scores 3 of 6 with this code. Everything is in `improved/`. It holds none of the authors' materials and no input data.
 
 ## The rates and the figure
 

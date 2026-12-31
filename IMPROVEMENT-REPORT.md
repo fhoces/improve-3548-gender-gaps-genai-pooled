@@ -6,7 +6,7 @@
 | Authors | Katelyn Cranney, Solène Delecourt and Rembrand Koning, 2026 |
 | Version used | Harvard Business School Working Paper 25-023, revision of May 2026, https://www.hbs.edu/faculty/publications/66548 |
 | Census score before | 2 of 6: method described in detail; no code or data published |
-| Census score after | 5 of 6: the pooled adoption rates are computed again from the per-source rates and sample sizes the paper prints, and match; mark "inputs read off a figure; sample sizes as printed" |
+| Census score after | 3 of 6 since 31 December 2026: pooling results that other surveys printed is arithmetic, not a run on data; mark "inputs read off a figure; sample sizes as printed". Before that date: 5 of 6: the pooled adoption rates are computed again from the per-source rates and sample sizes the paper prints, and match; mark "inputs read off a figure; sample sizes as printed" |
 | Date | 28 December 2026 |
 | Done by | Claude Opus 5.5, under the census project's improvement protocol |
 | Cost | 5.42 dollars at API list prices: 2.40 for the searches, the code and its checks and 3.02 for the second check and this repository |
@@ -58,3 +58,9 @@ Python 3.11 with PyMuPDF 1.27. From the folder `improved/`: `python3 code/run_al
 - `improved/test/`: `check.py` (checks against the numbers the paper prints, the two tests of the reading, the planted errors) and `read_a2.py` (reads the percentages of Table A2 from the PDF).
 - `improved/out/`: the pooled numbers (`pooled.tsv`), the checks, the choices, the axis fit.
 - `improved/inputs/SOURCES.tsv`: the paper's address and checksum.
+
+## Note of 31 December 2026: the level of the study
+
+Some levels of the census changed on this date, after a second assessment of its studies. Nothing in the code or the results of this repository changed. The level with this improvement went from 5 to 3: pooling results that other surveys printed is arithmetic, not a run on data. The pooled numbers still match the printed ones. What the repository adds is the pooling rule as code, and the check that the rates and sample sizes in the paper give its main numbers.
+
+31 December 2026: as published 2 of 6, unchanged; with this improvement 5 to 3 of 6.
